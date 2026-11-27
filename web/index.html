@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KI-Harness</title>
+<script>document.documentElement.dataset.theme=localStorage.getItem("harness-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");</script>
+<link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/"><i>H</i>KI-Harness</a>
+  <nav class="nav" id="nav">
+    <a href="#/" data-nav="faelle">Fälle</a>
+    <a href="#/sitzungen" data-nav="sitzungen">Sitzungen</a>
+    <a href="#/pruefer" data-nav="pruefer">Prüfer</a>
+  </nav>
+  <span class="sp"></span>
+  <span class="pill" id="mstat" title="Status des lokalen Modells"><b></b><span>…</span></span>
+  <div class="user" id="user"></div>
+  <button class="iconbtn" id="themeBtn" type="button" aria-label="Hell oder dunkel"></button>
+</header>
+<div id="app"></div>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js?v=4"></script>
+</body>
+</html>

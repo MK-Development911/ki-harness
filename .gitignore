@@ -1,0 +1,15 @@
+.venv/
+.env
+__pycache__/
+daten/
+rust/target/
+tresor/
+*.key
+*.exe
+linux/
+# Aufzeichnungen nur vom Beispielfall F-2026-0815 (für den Wiedergabe-Modus)
+sitzungen/*
+!sitzungen/S-2026-11-22-002546/
+!sitzungen/S-2026-11-22-180131/
+!sitzungen/S-2026-11-24-200029/
+*.bkp

@@ -1,0 +1,10 @@
+KONTOAUSZUG Gehaltskonto 3318 (fiktiv)
+Kontoinhaberin: Lena S.
+Zeitraum: 01.08.2026 bis 31.10.2026
+
+Datum      | Buchungstext                                   | Betrag
+31.08.2026 | Gehalt Nordwerk Logistik GmbH, PNr 20417       | +  2.310,45 EUR
+02.09.2026 | Miete Wohnung Kassel                           | -    780,00 EUR
+30.09.2026 | Gehalt Nordwerk Logistik GmbH, PNr 20417       | +  2.310,45 EUR
+02.10.2026 | Miete Wohnung Kassel                           | -    780,00 EUR
+30.10.2026 | Gehalt Nordwerk Logistik GmbH, PNr 20417       | +  2.310,45 EUR

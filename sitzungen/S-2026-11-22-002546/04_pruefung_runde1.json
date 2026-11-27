@@ -1,0 +1,191 @@
+[
+  {
+    "id": "A1",
+    "status": "Beleg abgewiesen",
+    "gruende": [
+      "Beleg 2: Zitat steht nicht wörtlich im Original"
+    ],
+    "belege": [
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 320,
+          "bis": 400
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      },
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": null,
+        "in_fallakte": true,
+        "zitat_woertlich": false,
+        "vom_agenten_gelesen": true
+      },
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 563,
+          "bis": 643
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      },
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 725,
+          "bis": 805
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      },
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 806,
+          "bis": 886
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      },
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 887,
+          "bis": 967
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      },
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 1049,
+          "bis": 1129
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      },
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 1130,
+          "bis": 1210
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      },
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 1211,
+          "bis": 1291
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      }
+    ]
+  },
+  {
+    "id": "A2",
+    "status": "Belegter Fakt",
+    "gruende": [],
+    "belege": [
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 1292,
+          "bis": 1372
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      },
+      {
+        "dokument_id": "DOK-KA-2026-10",
+        "stelle": {
+          "von": 1373,
+          "bis": 1453
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      }
+    ]
+  },
+  {
+    "id": "A3",
+    "status": "Belegter Fakt",
+    "gruende": [],
+    "belege": [
+      {
+        "dokument_id": "DOK-BRIEF-2026-10",
+        "stelle": {
+          "von": 217,
+          "bis": 320
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      }
+    ]
+  },
+  {
+    "id": "A4",
+    "status": "Beleg abgewiesen",
+    "gruende": [
+      "Beleg 1: Zitat steht nicht wörtlich im Original"
+    ],
+    "belege": [
+      {
+        "dokument_id": "DOK-BRIEF-2026-10",
+        "stelle": null,
+        "in_fallakte": true,
+        "zitat_woertlich": false,
+        "vom_agenten_gelesen": true
+      }
+    ]
+  },
+  {
+    "id": "A5",
+    "status": "Beleg abgewiesen",
+    "gruende": [
+      "Beleg 1: Dokument 'A1' existiert nicht",
+      "Grundlage A1 ist kein belegter Fakt"
+    ],
+    "belege": [
+      {
+        "dokument_id": "A1",
+        "stelle": null,
+        "in_fallakte": false,
+        "zitat_woertlich": false,
+        "vom_agenten_gelesen": false
+      }
+    ]
+  },
+  {
+    "id": "A6",
+    "status": "Beleg abgewiesen",
+    "gruende": [
+      "Beleg 1: Dokument 'A2' existiert nicht"
+    ],
+    "belege": [
+      {
+        "dokument_id": "A2",
+        "stelle": null,
+        "in_fallakte": false,
+        "zitat_woertlich": false,
+        "vom_agenten_gelesen": false
+      }
+    ]
+  }
+]

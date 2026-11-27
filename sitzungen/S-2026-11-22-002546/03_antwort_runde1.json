@@ -1,0 +1,177 @@
+{
+  "fall": "F-2026-0815",
+  "runde": 1,
+  "modell": "mistral-nemo",
+  "aussagen": [
+    {
+      "id": "A1",
+      "typ": "fakt",
+      "aussage": "Es wurden 9 Bareinzahlungen von je 9.000 bis 9.800 € zwischen dem 02.10. und 20.10.2026 getätigt.",
+      "belege": [
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "02.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.400,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        },
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "03.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.800,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        },
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "07.10.2026 | Bareinzahlung, Filiale Kassel-Wilhelmshöhe        | +  9.000,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        },
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "09.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.650,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        },
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "12.10.2026 | Bareinzahlung, Filiale Baunatal                   | +  9.200,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        },
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "14.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.750,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        },
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "16.10.2026 | Bareinzahlung, Filiale Kassel-Wilhelmshöhe        | +  9.100,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        },
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "19.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.500,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        },
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "20.10.2026 | Bareinzahlung, Filiale Baunatal                   | +  9.300,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        }
+      ]
+    },
+    {
+      "id": "A2",
+      "typ": "fakt",
+      "aussage": "Es folgten 2 Auslandsüberweisungen nach Litauen.",
+      "belege": [
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "21.10.2026 | Auslandsüberweisung UAB Baltic Trade Partners LT  | - 38.000,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        },
+        {
+          "dokument_id": "DOK-KA-2026-10",
+          "zitat": "23.10.2026 | Auslandsüberweisung UAB Baltic Trade Partners LT  | - 41.500,00 EUR",
+          "dokument": "Kontoauszug Oktober 2026",
+          "datei": "kontoauszug_2026-10.txt",
+          "datum": "2026-10-31",
+          "dokument_sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+        }
+      ]
+    },
+    {
+      "id": "A3",
+      "typ": "fakt",
+      "aussage": "Der Kunde hat in seinem Brief vom 27.10.2026 angegeben, dass die Bareinzahlungen aus Barzahlungen mehrerer Privatkunden für Renovierungsarbeiten stammen.",
+      "belege": [
+        {
+          "dokument_id": "DOK-BRIEF-2026-10",
+          "zitat": "Die Bareinzahlungen im Oktober stammen aus Barzahlungen mehrerer Privatkunden für Renovierungsarbeiten.",
+          "dokument": "Brief des Kunden",
+          "datei": "kundenbrief_2026-10-27.txt",
+          "datum": "2026-10-27",
+          "dokument_sha256": "65238c8502e176ab5e45bf599d2e0e968ab4c3ec2af4d033441ec7a2af84c28d"
+        }
+      ]
+    },
+    {
+      "id": "A4",
+      "typ": "fakt",
+      "aussage": "Die Überweisungen nach Litauen betreffen den Einkauf von Werkzeug und Material bei einem Großhändler.",
+      "belege": [
+        {
+          "dokument_id": "DOK-BRIEF-2026-10",
+          "zitat": "Die Überweisungen nach Litauen betreffen den Einkauf von Werkzeug und Material bei einem Großhändler.",
+          "dokument": "Brief des Kunden",
+          "datei": "kundenbrief_2026-10-27.txt",
+          "datum": "2026-10-27",
+          "dokument_sha256": "65238c8502e176ab5e45bf599d2e0e968ab4c3ec2af4d033441ec7a2af84c28d"
+        }
+      ]
+    },
+    {
+      "id": "A5",
+      "typ": "schlussfolgerung",
+      "aussage": "Die Bareinzahlungen könnten auf Geldwäsche hindeuten, da sie in einer Höhe und Häufigkeit vorgenommen wurden, die ungewöhnlich für das Geschäftsprofil des Kunden sind.",
+      "belege": [
+        {
+          "dokument_id": "A1",
+          "zitat": "Es wurden 9 Bareinzahlungen von je 9.000 bis 9.800 € zwischen dem 02.10. und 20.10.2026 getätigt.",
+          "dokument": "A1",
+          "datei": null,
+          "datum": null,
+          "dokument_sha256": null
+        }
+      ],
+      "basiert_auf": [
+        "A1"
+      ],
+      "herleitung": "Die Höhe und Häufigkeit der Bareinzahlungen weichen von dem erwarteten Geschäftsprofil des Kunden ab, das in der KYC-Akte angegeben wurde."
+    },
+    {
+      "id": "A6",
+      "typ": "schlussfolgerung",
+      "aussage": "Die Überweisungen nach Litauen könnten ebenfalls auf Geldwäsche hindeuten, da sie in einer Höhe vorgenommen wurden, die ungewöhnlich für das Geschäftsprofil des Kunden sind.",
+      "belege": [
+        {
+          "dokument_id": "A2",
+          "zitat": "Es folgten 2 Auslandsüberweisungen nach Litauen.",
+          "dokument": "A2",
+          "datei": null,
+          "datum": null,
+          "dokument_sha256": null
+        }
+      ],
+      "basiert_auf": [
+        "A2"
+      ],
+      "herleitung": "Die Höhe der Überweisungen weicht von dem erwarteten Geschäftsprofil des Kunden ab, das in der KYC-Akte angegeben wurde."
+    }
+  ]
+}

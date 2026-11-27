@@ -1,0 +1,22 @@
+[
+  {
+    "id": "A5",
+    "status": "Beleg abgewiesen",
+    "gruende": [
+      "Grundlage A5 ist kein belegter Fakt"
+    ],
+    "abweichungen": [],
+    "belege": [
+      {
+        "dokument_id": "DOK-KYC-2024-03",
+        "stelle": {
+          "von": 318,
+          "bis": 403
+        },
+        "in_fallakte": true,
+        "zitat_woertlich": true,
+        "vom_agenten_gelesen": true
+      }
+    ]
+  }
+]

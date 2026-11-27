@@ -1,0 +1,11 @@
+{
+  "fall": "F-2026-0815",
+  "fall_titel": "Malerbetrieb K.",
+  "analystin": "M. Berger",
+  "auftrag": "Prüfe, ob die Bareinzahlungen auf Geldwäsche hindeuten. Belege jede Aussage mit einer Stelle aus der Fallakte.",
+  "modell": "mistral-nemo",
+  "agent": "ollama",
+  "aufzeichnung": null,
+  "prompt_version": "2026-11-21.1",
+  "prompt_sha256": "1fcabfb93a2c2df6ceba841f4dd13d1f8c2209b9383a3e572a647ba85a262424"
+}

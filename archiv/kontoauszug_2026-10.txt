@@ -1,0 +1,24 @@
+KONTOAUSZUG Nr. 10/2026
+Kontoinhaber: Malerbetrieb K., Inh. Jonas K.
+Konto: Geschäftskonto 4471 (fiktiv)
+Zeitraum: 01.10.2026 bis 31.10.2026
+Auszugsdatum: 31.10.2026
+
+Datum      | Buchungstext                                      | Betrag
+01.10.2026 | Alter Saldo                                       |    3.214,56 EUR
+02.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.400,00 EUR
+03.10.2026 | Lastschrift Farbenhandel Nordhessen GmbH          | -  1.284,37 EUR
+05.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.800,00 EUR
+07.10.2026 | Bareinzahlung, Filiale Kassel-Wilhelmshöhe        | +  9.000,00 EUR
+08.10.2026 | Gutschrift Wohnbau Fuldatal eG, RE 2026-118       | +  2.380,00 EUR
+09.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.650,00 EUR
+12.10.2026 | Bareinzahlung, Filiale Baunatal                   | +  9.200,00 EUR
+14.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.750,00 EUR
+15.10.2026 | Lastschrift Kfz-Versicherung                      | -    412,90 EUR
+16.10.2026 | Bareinzahlung, Filiale Kassel-Wilhelmshöhe        | +  9.100,00 EUR
+19.10.2026 | Bareinzahlung, Filiale Kassel-Mitte               | +  9.500,00 EUR
+20.10.2026 | Bareinzahlung, Filiale Baunatal                   | +  9.300,00 EUR
+21.10.2026 | Auslandsüberweisung UAB Baltic Trade Partners LT  | - 38.000,00 EUR
+23.10.2026 | Auslandsüberweisung UAB Baltic Trade Partners LT  | - 41.500,00 EUR
+28.10.2026 | Lastschrift Finanzamt Kassel, USt-VZ 09/2026      | -  1.096,00 EUR
+31.10.2026 | Neuer Saldo                                       |    8.001,29 EUR

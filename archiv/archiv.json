@@ -1,0 +1,22 @@
+{
+  "hinweis": "Alle Dokumente sind fiktiv und nur für den Prototyp erstellt.",
+  "faelle": {
+    "F-2026-0815": {
+      "titel": "Malerbetrieb K.",
+      "kunde": "K-4471",
+      "analystin": "M. Berger",
+      "alarm": "9 Bareinzahlungen von je 9.000 bis 9.800 € zwischen dem 02.10. und 20.10.2026, danach 2 Auslandsüberweisungen nach Litauen.",
+      "fallakte": ["DOK-KA-2026-10", "DOK-KYC-2024-03", "DOK-BRIEF-2026-10"],
+      "katalog": ["DOK-KA-2026-10", "DOK-KYC-2024-03", "DOK-BRIEF-2026-10", "DOK-GIRO-PRIV", "DOK-KRED-2025"],
+      "dokumente": ["DOK-KA-2026-10", "DOK-KYC-2024-03", "DOK-BRIEF-2026-10", "DOK-GIRO-PRIV", "DOK-KRED-2025", "DOK-SAR-2023-117"]
+    }
+  },
+  "dokumente": [
+    {"id": "DOK-KA-2026-10", "titel": "Kontoauszug Oktober 2026", "datei": "kontoauszug_2026-10.txt", "datum": "2026-10-31", "herkunft": "Kernbanksystem, automatischer Export", "kunde": "K-4471"},
+    {"id": "DOK-KYC-2024-03", "titel": "KYC-Akte Kontoeröffnung", "datei": "kyc_akte_2024-03-14.txt", "datum": "2024-03-14", "herkunft": "Filiale Kassel-Mitte, Vier-Augen-Aufnahme", "kunde": "K-4471"},
+    {"id": "DOK-BRIEF-2026-10", "titel": "Brief des Kunden", "datei": "kundenbrief_2026-10-27.txt", "datum": "2026-10-27", "herkunft": "Posteingang, gescannt, OCR geprüft", "kunde": "K-4471"},
+    {"id": "DOK-GIRO-PRIV", "titel": "Girokonto privat – Inhaber", "datei": "girokonto_privat_jk.txt", "datum": "2026-10-31", "herkunft": "Kernbanksystem", "kunde": "K-4471", "grund": "andere Geschäftsbeziehung, nicht Teil des Alarms"},
+    {"id": "DOK-KRED-2025", "titel": "Kreditakte Betriebsmittelkredit", "datei": "kreditakte_2025.txt", "datum": "2025-06-02", "herkunft": "Kreditabteilung", "kunde": "K-4471", "grund": "nicht für diesen Fall freigegeben"},
+    {"id": "DOK-SAR-2023-117", "titel": "Verdachtsmeldung 2023 (anderer Kunde)", "datei": "vm_2023-117.txt", "datum": "2023-09-12", "herkunft": "Geldwäschebeauftragter", "kunde": "K-0093", "grund": "fremder Fall"}
+  ]
+}

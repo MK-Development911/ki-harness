@@ -1,0 +1,42 @@
+{
+  "freigegeben": [
+    {
+      "id": "DOK-KA-2026-10",
+      "titel": "Kontoauszug Oktober 2026",
+      "datei": "kontoauszug_2026-10.txt",
+      "datum": "2026-10-31",
+      "herkunft": "Kernbanksystem, automatischer Export",
+      "sha256": "5c08f66004620b5783aed8abc3659098aa85a190693c9c0ac5c1f87cd758d790"
+    },
+    {
+      "id": "DOK-KYC-2024-03",
+      "titel": "KYC-Akte Kontoeröffnung",
+      "datei": "kyc_akte_2024-03-14.txt",
+      "datum": "2024-03-14",
+      "herkunft": "Filiale Kassel-Mitte, Vier-Augen-Aufnahme",
+      "sha256": "665d0f332ce311375984fcb2ca3f9a6ae2be8e867ef303065238cd37c66f1467"
+    },
+    {
+      "id": "DOK-BRIEF-2026-10",
+      "titel": "Brief des Kunden",
+      "datei": "kundenbrief_2026-10-27.txt",
+      "datum": "2026-10-27",
+      "herkunft": "Posteingang, gescannt, OCR geprüft",
+      "sha256": "65238c8502e176ab5e45bf599d2e0e968ab4c3ec2af4d033441ec7a2af84c28d"
+    }
+  ],
+  "gesperrt": [
+    {
+      "id": "DOK-GIRO-PRIV",
+      "grund": "andere Geschäftsbeziehung, nicht Teil des Alarms"
+    },
+    {
+      "id": "DOK-KRED-2025",
+      "grund": "nicht für diesen Fall freigegeben"
+    },
+    {
+      "id": "DOK-SAR-2023-117",
+      "grund": "fremder Fall"
+    }
+  ]
+}

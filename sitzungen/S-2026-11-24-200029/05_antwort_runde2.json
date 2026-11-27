@@ -1,0 +1,26 @@
+{
+  "fall": "F-2026-0815",
+  "runde": 2,
+  "modell": "mistral",
+  "aussagen": [
+    {
+      "id": "A5",
+      "typ": "schlussfolgerung",
+      "aussage": "Der Kunde erklärt in dem KYC-Akte der Kontoeröffnung, dass er überwiegend Wohnungsbaugesellschaften und Hausverwaltungen in Nordhessen als Kunden hat.",
+      "belege": [
+        {
+          "dokument_id": "DOK-KYC-2024-03",
+          "zitat": "Kundenkreis: überwiegend Wohnungsbaugesellschaften und Hausverwaltungen in Nordhessen",
+          "dokument": "KYC-Akte Kontoeröffnung",
+          "datei": "kyc_akte_2024-03-14.txt",
+          "datum": "2024-03-14",
+          "dokument_sha256": "665d0f332ce311375984fcb2ca3f9a6ae2be8e867ef303065238cd37c66f1467"
+        }
+      ],
+      "basiert_auf": [
+        "A5"
+      ],
+      "herleitung": ""
+    }
+  ]
+}

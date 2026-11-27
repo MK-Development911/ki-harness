@@ -1,0 +1,8 @@
+KONTOAUSZUG Privatgirokonto (fiktiv)
+Kontoinhaber: Jonas K.
+Zeitraum: 01.10.2026 bis 31.10.2026
+
+01.10.2026 | Alter Saldo                        |    1.902,14 EUR
+01.10.2026 | Miete Wohnung Kassel                | -    890,00 EUR
+15.10.2026 | Umbuchung vom Geschäftskonto        | +  2.500,00 EUR
+31.10.2026 | Neuer Saldo                         |    3.512,14 EUR

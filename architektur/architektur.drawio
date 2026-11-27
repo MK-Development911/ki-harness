@@ -1,0 +1,302 @@
+<mxfile host="Electron" pages="3">
+  <diagram name="1 Kontext" id="seite1">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" page="1" pageWidth="1200" pageHeight="760" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" value="&lt;b&gt;C4 Ebene 1 · Kontext: Wer arbeitet mit dem KI-Harness?&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ana" value="&lt;b&gt;Analystin&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Person]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Erteilt Auftrag, prüft Aussagen, entscheidet und gibt frei&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#08427B;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="60" y="120" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pru" value="&lt;b&gt;Prüfer&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Person]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Revision, Abschlussprüfung&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#08427B;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="60" y="330" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="har" value="&lt;b&gt;KI-Harness&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Softwaresystem]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Einziger Weg des Modells zu Daten. Prüft jeden Beleg am Original und protokolliert jeden Schritt.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#1168BD;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="480" y="210" width="260" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" value="&lt;b&gt;Modellserver + LLM&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Externes System · lokal]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Ollama mit Mistral. Hat keinen Zugang zu Dokumenten.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#8A8A8A;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="900" y="100" width="230" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="arc" value="&lt;b&gt;Dokumentenarchiv&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Datenspeicher]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Originale und ihre Hashes&lt;/font&gt;" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#438DD5;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="900" y="290" width="230" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="gwb" value="&lt;b&gt;Geldwäschebeauftragte:r&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Person]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Entscheidet über den Versand der Verdachtsmeldung&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#08427B;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="420" y="500" width="240" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="wor" value="&lt;b&gt;WORM-Speicher&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Zielbild]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Abgeschlossene Sitzungen unveränderbar&lt;/font&gt;" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;rounded=1;whiteSpace=wrap;html=1;arcSize=8;dashed=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#8A8A8A;fontColor=#444444;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="900" y="520" width="230" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" value="Auftrag, Entscheidung ↔&lt;br&gt;Aussagen mit Belegen" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.2;startArrow=block;startFill=1;" edge="1" parent="1" source="ana" target="har">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="175" />
+              <mxPoint x="400" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="rechnet Hash-Kette nach&lt;br&gt;(ohne Inhalte)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.8;" edge="1" parent="1" source="pru" target="har">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="385" />
+              <mxPoint x="400" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="Prompt + gelesene&lt;br&gt;Texte ↔ JSON" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.25;entryX=0;entryY=0.5;startArrow=block;startFill=1;" edge="1" parent="1" source="har" target="llm">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="247" />
+              <mxPoint x="820" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="liest Originale" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.75;entryX=0;entryY=0.5;" edge="1" parent="1" source="har" target="arc">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="820" y="322" />
+              <mxPoint x="820" y="355" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="Entwurf Verdachtsmeldung&lt;br&gt;(Übergabe außerhalb des Systems)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.2308;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="har" target="gwb">
+          <mxGeometry x="0.0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="Sitzung ablegen (Zielbild)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.9;exitY=1;entryX=0;entryY=0.5;dashed=1;" edge="1" parent="1" source="har" target="wor">
+          <mxGeometry x="0.4" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="714" y="585" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c15" value="Gestrichelt = Zielbild, im Prototyp noch nicht umgesetzt." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="40" y="700" width="1000" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="2 Container" id="seite2">
+    <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" page="1" pageWidth="1380" pageHeight="820" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" value="&lt;b&gt;C4 Ebene 2 · Container: Was läuft auf dem Analysten-Rechner?&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="40" y="15" width="1200" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="ana" value="&lt;b&gt;Analystin&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Person]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Prüft und gibt frei&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#08427B;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="50" y="160" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="pru" value="&lt;b&gt;Prüfer&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Person]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Prüft die Nachweiskette&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#08427B;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="50" y="380" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="&lt;b&gt;Analysten-Rechner (keine Verbindung nach außen nötig)&lt;/b&gt;" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;dashed=1;strokeWidth=2;fillColor=none;strokeColor=#444444;fontColor=#444444;verticalAlign=bottom;align=left;spacingLeft=12;spacingBottom=6;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="340" y="80" width="980" height="670" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="&lt;b&gt;KI-Harness.exe&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Container · Rust, egui]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Oberfläche und Harness-Kern in einem Prozess. Kein Browser, kein offener Port.&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#1168BD;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="420" y="230" width="270" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="oll" value="&lt;b&gt;Ollama&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Container · Modellserver]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Nur auf 127.0.0.1:11434, strukturierte Ausgabe per JSON-Schema&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#8A8A8A;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="980" y="130" width="270" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" value="&lt;b&gt;Mistral 7B&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Sprachmodell]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Lokales Modell, austauschbar über .env&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#8A8A8A;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="980" y="320" width="270" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="arc" value="&lt;b&gt;Dokumentenarchiv&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Dateien · archiv/, daten/]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Originale, erkannter Text, SHA-256, Fälle&lt;/font&gt;" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#438DD5;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="380" y="540" width="260" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="sit" value="&lt;b&gt;Sitzungsordner&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Dateien · sitzungen/]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Antworten, Prüfungen, Nachweis, Protokoll mit Hash-Kette&lt;/font&gt;" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#438DD5;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="690" y="540" width="260" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="wor" value="&lt;b&gt;WORM-Speicher&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Zielbild]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Objektlock nach Abschluss&lt;/font&gt;" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;rounded=1;whiteSpace=wrap;html=1;arcSize=8;dashed=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#8A8A8A;fontColor=#444444;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1030" y="540" width="230" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" value="Auftrag,&lt;br&gt;Entscheidung" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.25;" edge="1" parent="1" source="ana" target="app">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="215" />
+              <mxPoint x="340" y="267" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="Hash-Kette&lt;br&gt;prüfen" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.75;" edge="1" parent="1" source="pru" target="app">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="340" y="435" />
+              <mxPoint x="340" y="342" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e13" value="HTTP /api/chat" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.3;entryX=0;entryY=0.5;startArrow=block;startFill=1;" edge="1" parent="1" source="app" target="oll">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="830" y="275" />
+              <mxPoint x="830" y="185" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="führt aus" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="oll" target="llm">
+          <mxGeometry x="0.0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="liest, nimmt Uploads auf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.2;exitY=1;entryX=0.36;entryY=0;" edge="1" parent="1" source="app" target="arc">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="474" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e16" value="schreibt fortlaufend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.85;exitY=1;entryX=0.5;entryY=0;" edge="1" parent="1" source="app" target="sit">
+          <mxGeometry x="0.0" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="460" />
+              <mxPoint x="820" y="460" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="sperren" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;dashed=1;" edge="1" parent="1" source="sit" target="wor">
+          <mxGeometry x="0.0" relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c18" value="Gestrichelt = Zielbild. Die Web-Version (Python/FastAPI) nutzt dieselben Ordner und dieselben Formate." style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#333333;" vertex="1" parent="1">
+          <mxGeometry x="40" y="765" width="1200" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="3 Komponenten" id="seite3">
+    <mxGraphModel dx="678" dy="627" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1060" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="c1" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=22;fontColor=#333333;" value="&lt;b&gt;Die Architektur: Das Innere des KI-Harness&lt;/b&gt;" vertex="1">
+          <mxGeometry height="40" width="1200" x="40" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="ana" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#08427B;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Analysten/Prüfer&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;[Person]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="110" width="200" x="30" y="125" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" parent="1" style="rounded=1;arcSize=2;whiteSpace=wrap;html=1;dashed=1;strokeWidth=2;fillColor=none;strokeColor=#444444;fontColor=#444444;verticalAlign=bottom;align=left;spacingLeft=12;spacingBottom=6;fontSize=13;" value="&lt;b&gt;KI-Harness.exe&lt;/b&gt;" vertex="1">
+          <mxGeometry height="690" width="1010" x="330" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="gui" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#1168BD;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Oberfläche&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[gui/]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Fälle, Prüfung in 5 Schritten, Prüferansicht&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="370" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="die" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#1168BD;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Dienst&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[dienst.rs]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Startet Sitzungen, wählt Modus und Agent&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="700" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="abl" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#1168BD;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Ablage&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[ablage.rs]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Übersicht, Archiv, Aufzeichnungen, Prüferansicht&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="1040" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="wrk" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#1168BD;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Zugang Dokumente&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Werkzeuge in sitzung.rs]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;liste_dokumente, lies_dokument. Sperrt alles außerhalb der Fallakte&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="370" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="sit" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#C94F08;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Sitzung (Steuerung)&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[sitzung.rs]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Agent-Schleife, max. 3 Runden, Entscheidungen, Freigabe&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="700" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="age" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#1168BD;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Zugang lokale LLM&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[agent.rs]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Ollama, Wiedergabe oder Demo-Skript&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="1040" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="arm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#1168BD;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Archivmodul&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[archiv.rs]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Lädt, normalisiert und hasht Originale&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="370" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="prf" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#C94F08;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Prüfskript&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[pruefung.rs · keine KI]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Fallakte? wörtlich? gelesen? Passen Zahlen, Datum, Dokument zur Aussage?&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="700" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="pro" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#1168BD;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Protokollanbindung&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[protokoll.rs]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;Einziger Schreiber der Hash-Kette&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="240" x="1040" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="arc" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#438DD5;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Dokumentenarchiv&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Dateien]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;archiv/, daten/&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="230" x="375" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="sto" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#438DD5;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Sitzungsordner&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Dateien]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;protokoll.jsonl (Hash-Kette), Antworten, Nachweis&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="230" x="1045" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="oll" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#8A8A8A;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;Modellserver&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Ollama]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;nur lokal erreichbar&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="230" x="1460" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="llm" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=8;fillColor=#8A8A8A;strokeColor=#0B3D66;fontColor=#FFFFFF;fontSize=14;" value="&lt;b&gt;LLM&lt;/b&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;[Mistral 7B]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&#39;font-size:11px&#39;&gt;sieht nur gelieferte Texte&lt;/font&gt;" vertex="1">
+          <mxGeometry height="120" width="230" x="1460" y="560" as="geometry" />
+        </mxCell>
+        <mxCell id="wor" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=12;rounded=1;whiteSpace=wrap;html=1;arcSize=8;dashed=1;strokeWidth=2;fillColor=#FFFFFF;strokeColor=#8A8A8A;fontColor=#444444;fontSize=14;" value="&lt;b&gt;WORM-Speicher&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;[Zielbild]&lt;/font&gt;&lt;br&gt;&lt;br&gt;&lt;font style=&quot;font-size:11px&quot;&gt;Tresorablage nach Abschluss -&lt;br&gt;gehashtes Prüfungspaket&lt;br&gt;(Einmalig)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="230" x="1460" y="830" as="geometry" />
+        </mxCell>
+        <mxCell id="e19" edge="1" parent="1" source="ana" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.583;" target="gui" value="1. Auftrag">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="300" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e21" edge="1" parent="1" source="gui" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="die" value="Aufrufe">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e22" edge="1" parent="1" source="die" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;" target="abl" value="lesen">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" edge="1" parent="1" source="die" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="sit" value="startet">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e24" edge="1" parent="1" source="gui" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.7;exitY=1;entryX=0.15;entryY=0;startArrow=block;startFill=1;" target="sit" value="7. Entscheidung ↔ Eskalation">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="538" y="275" />
+              <mxPoint x="736" y="275" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e25" edge="1" parent="1" source="sit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;startArrow=block;startFill=1;" target="wrk" value="Aufruf&lt;br&gt;↔ Text">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e26" edge="1" parent="1" source="wrk" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="arm" value="2. liest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e27" edge="1" parent="1" source="arm" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="arc" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e28" edge="1" parent="1" source="sit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.25;entryX=0;entryY=0.25;startArrow=block;startFill=1;" target="age" value="3. Prompt&lt;br&gt;↔ Schritt">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e29" edge="1" parent="1" source="age" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=0;entryY=0.5;startArrow=block;startFill=1;" target="oll" value="HTTP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e30" edge="1" parent="1" source="oll" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;startArrow=block;startFill=1;" target="llm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" edge="1" parent="1" source="sit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;startArrow=block;startFill=1;" target="prf" value="5. Aussagen&lt;br&gt;↔ Ergebnis">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" edge="1" parent="1" source="prf" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="arm" value="Originale">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e33" edge="1" parent="1" source="sit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.6;entryX=0;entryY=0.5;" target="pro" value="4. 6. jeder&lt;br&gt;Schritt">
+          <mxGeometry relative="1" x="0.1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1005" y="392" />
+              <mxPoint x="1005" y="620" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e34" edge="1" parent="1" source="sit" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.85;entryX=0;entryY=0.5;" target="sto" value="Antworten,&lt;br&gt;Nachweis">
+          <mxGeometry relative="1" x="0.75" as="geometry">
+            <Array as="points">
+              <mxPoint x="965" y="422" />
+              <mxPoint x="965" y="895" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e35" edge="1" parent="1" source="pro" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="sto" value="schreibt Kette">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e36" edge="1" parent="1" source="abl" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.5;entryX=1;entryY=0.5;" target="sto" value="liest, rechnet&lt;br&gt;Kette nach">
+          <mxGeometry relative="1" x="0.5" as="geometry">
+            <Array as="points">
+              <mxPoint x="1310" y="170" />
+              <mxPoint x="1310" y="895" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e37" edge="1" parent="1" source="sto" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;jettySize=auto;fontSize=11;strokeWidth=1.5;strokeColor=#555555;fontColor=#222222;labelBackgroundColor=#FFFFFF;endArrow=block;endFill=1;exitX=1;exitY=0.8;entryX=0;entryY=0.8;dashed=1;" target="wor" value="sperren">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
